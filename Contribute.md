@@ -54,10 +54,10 @@ $ pip install -r requirements.txt
 ```
 
 ## Step 5: I think that's it
-You can try running with 
-`python manage.py makemigrations`
-`python manage.py migrate`
-`python manage.py runserver`
+You can try running with
+1. `python manage.py makemigrations`
+2. `python manage.py migrate`
+3. `python manage.py runserver`
 
 
 Next, read the [[Style Guide|Style-Guide]] if you want to help us build better teams.
