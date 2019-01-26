@@ -17,6 +17,10 @@ Now cd into twdev (or whatever you named your venv) and activate it
 ```bash
 $ source bin/activate
 ```
+Note: Use if on Windows System
+```bash
+$ source Scripts/activate
+```
 
 For windows: cd into twdev/Scripts and run activate.bat
 
