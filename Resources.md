@@ -7,6 +7,7 @@ Helpful Links and Documentation
 - Note than when overriding some blocks it may make sense to make use of {{ block.super }} ([inheritance docs](https://docs.djangoproject.com/en/1.10/ref/templates/language/#template-inheritance)).
 
 ## Django Docs
+- Getting started with Django [Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/)
 - The more you read about [Migration Files](https://docs.djangoproject.com/en/1.11/topics/migrations/), the better.
 
 ## Heroku Docs
