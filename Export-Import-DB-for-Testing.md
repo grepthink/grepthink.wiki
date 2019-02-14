@@ -13,8 +13,6 @@ Password	none
 Connection URL	postgresql://localhost
 ```
 
-![postgres.app](https://imgur.com/evDa6IT)
-
 ### Windows
 
 This guide looks decent, haven' tested.
@@ -32,7 +30,7 @@ heroku login
 Grab the latest backup. _(Note: this will create a latest.dump file in your current working directory)_:
 ```
 heroku pg:backups:capture
-heroku pg:backups:download
+heroku pg:backups:download --app grepthink
 ```
 
 ## 3. Restore dump into your running Postgres db
