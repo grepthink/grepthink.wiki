@@ -45,7 +45,7 @@ If successful you should see messages regarding each table being restored.
 
 Add the following to your .env file:
 ```
-USE_LOCAL_POSTGRES=True
+USE_POSTGRES_LOCAL=True
 POSTGRES_DATABASE_URL=postgres://username:password@localhost/mydb
 ```
 
